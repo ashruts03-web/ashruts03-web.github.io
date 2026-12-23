@@ -26,6 +26,13 @@ html{scroll-behavior:smooth}section{animation:fade .8s ease both}@keyframes fade
 nav{justify-content:flex-start}nav .links{margin-left:auto}nav .links a{color:#dbeafe;text-decoration:none;margin-left:20px;font-size:15px}
 @media(max-width:700px){nav .links{display:none}}
 .contact{text-align:center;background:#0d2447;border:1px solid #1e3a5f;border-radius:24px;padding:40px;margin:0 6% 50px}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.btn{transition:.3s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(20,184,166,.35)}
+.tag{transition:.3s}.tag:hover{background:#14b8a6;color:#04201c;transform:translateY(-2px)}
+.hero h1,.hero .italic,.hero p{animation:fadeUp 1s ease both}.hero .italic{animation-delay:.15s}.hero p{animation-delay:.3s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 </style></head><body>
 <nav><div class=logo>AS</div><div><b>Ashrut Sharma</b><small>MBA · LPU PHAGWARA</small></div><div class=links><a href='#about'>About</a><a href='#experience'>Experience</a><a href='#projects'>Projects</a><a href='#skills'>Skills</a><a href='#education'>Education</a><a href='#contact'>Contact</a></div></nav>
 <div class=hero><span class=pill>● OPEN TO OPPORTUNITIES</span><h1>Ashrut <span>Sharma</span></h1>
@@ -58,4 +65,7 @@ nav{justify-content:flex-start}nav .links{margin-left:auto}nav .links a{color:#d
 <div class=card><h3>Master of Business Administration</h3><p>Lovely Professional University, Phagwara<br>CGPA 6.55 · Aug 2026 – Pursuing</p></div>
 <div class=card><h3>B.Sc. Hospitality and Hotel Administration</h3><p>IHM Shimla · CGPA 6.5 · 2020–2023</p></div>
 <div class=card><h3>Higher Secondary (PCM)</h3><p>Bharti Vidya Peeth Sr. Sec. School, Baijnath · 60%</p></div></div></section>
-<div class=contact id=contact><p class=kicker>Contact</p><h2>Let's connect</h2><p>Open to internships, live projects and opportunities in marketing, sales and operations.</p><br><a class=btn href='mailto:ashruts02@gmail.com'>Email Me</a><a class='btn alt' href='https://linkedin.com/in/ashrut-sharma-2540b32bb'>LinkedIn ↗</a><a class='btn alt' href='Ashrut-Sharma-Resume.pdf'>Download Resume</a></div><footer>© Ashrut Sharma · ashruts03-web.github.io</footer></body></html>
+<div class=contact id=contact><p class=kicker>Contact</p><h2>Let's connect</h2><p>Open to internships, live projects and opportunities in marketing, sales and operations.</p><br><a class=btn href='mailto:ashruts02@gmail.com'>Email Me</a><a class='btn alt' href='https://linkedin.com/in/ashrut-sharma-2540b32bb'>LinkedIn ↗</a><a class='btn alt' href='Ashrut-Sharma-Resume.pdf'>Download Resume</a></div><footer>© Ashrut Sharma · ashruts03-web.github.io</footer><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('section,.card,.contact').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+</script></body></html>
