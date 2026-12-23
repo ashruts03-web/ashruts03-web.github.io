@@ -20,8 +20,14 @@ h2{color:#fff;font-size:40px;margin-bottom:18px}.kicker{color:#5eead4;letter-spa
 .tag{display:inline-block;border:1px solid #2dd4bf;color:#99f6e4;padding:8px 16px;border-radius:20px;margin:5px}
 .photo{width:220px;height:220px;object-fit:cover;border-radius:24px;border:4px solid #14b8a6;margin-top:30px}
 footer{text-align:center;padding:34px;color:#94a3b8;border-top:1px solid #16345f}
+
+html{scroll-behavior:smooth}section{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+.card{transition:.3s}.card:hover{transform:translateY(-5px);border-color:#2dd4bf}
+nav{justify-content:flex-start}nav .links{margin-left:auto}nav .links a{color:#dbeafe;text-decoration:none;margin-left:20px;font-size:15px}
+@media(max-width:700px){nav .links{display:none}}
+.contact{text-align:center;background:#0d2447;border:1px solid #1e3a5f;border-radius:24px;padding:40px;margin:0 6% 50px}
 </style></head><body>
-<nav><div class=logo>AS</div><div><b>Ashrut Sharma</b><small>MBA · LPU PHAGWARA</small></div></nav>
+<nav><div class=logo>AS</div><div><b>Ashrut Sharma</b><small>MBA · LPU PHAGWARA</small></div><div class=links><a href='#about'>About</a><a href='#experience'>Experience</a><a href='#projects'>Projects</a><a href='#skills'>Skills</a><a href='#education'>Education</a><a href='#contact'>Contact</a></div></nav>
 <div class=hero><span class=pill>● OPEN TO OPPORTUNITIES</span><h1>Ashrut <span>Sharma</span></h1>
 <p class=italic>MBA student at Lovely Professional University & customer support professional</p>
 <p>I bring frontline customer experience from Teleperformance and Club Mahindra into the MBA classroom at LPU, Phagwara — where live industry, sales and brand-launch projects have turned that people-first grounding into revenue, positioning and operational insight.</p>
@@ -31,9 +37,9 @@ footer{text-align:center;padding:34px;color:#94a3b8;border-top:1px solid #16345f
 
 <div class=stats><div class='card stat'><b>3</b><p>Live projects at LPU</p></div><div class='card stat'><b>₹40,000</b><p>Bagichi brand-launch revenue</p></div><div class='card stat'><b>5</b><p>Certifications earned</p></div><div class='card stat'><b>2</b><p>Customer-facing roles</p></div></div>
 
-<section><p class=kicker>About</p><h2>From the front desk to the boardroom table</h2><p>I'm an MBA student at Lovely Professional University, Phagwara (Aug 2026 – pursuing, CGPA 6.55), building on a B.Sc. in Hospitality and Hotel Administration from IHM Shimla. At Teleperformance and Club Mahindra I learned service quality, records and follow-through; at LPU that mindset has met live operations, sales and brand-launch problems.</p></section>
+<section id=about><p class=kicker>About</p><h2>From the front desk to the boardroom table</h2><p>I'm an MBA student at Lovely Professional University, Phagwara (Aug 2026 – pursuing, CGPA 6.55), building on a B.Sc. in Hospitality and Hotel Administration from IHM Shimla. At Teleperformance and Club Mahindra I learned service quality, records and follow-through; at LPU that mindset has met live operations, sales and brand-launch problems.</p></section>
 
-<section><p class=kicker>Experience</p><h2>Where I've worked</h2><div class=grid>
+<section id=experience><p class=kicker>Experience</p><h2>Where I've worked</h2><div class=grid>
 <div class=card><p class=date>Jul 2024 – Jan 2025</p><h3>Customer Support Executive</h3><p><b>Teleperformance · Mohali</b></p><p>Resolved inquiries across phone, email and chat; CRM records, escalations, and CSAT targets over 7 months.</p></div>
 <div class=card><p class=date>Aug 2021 – Nov 2021</p><h3>Hospitality Management Intern</h3><p><b>Club Mahindra · Naldehra</b></p><p>Guest check-in/check-out and complaint resolution, coordinating with 3+ department teams.</p></div></div></section>
 
@@ -42,14 +48,14 @@ footer{text-align:center;padding:34px;color:#94a3b8;border-top:1px solid #16345f
 <div class=card><p class=date>No. 02 — Sales & Marketing · Nov 2026</p><h3>Park Avenue — Sales & Digital Marketing</h3><p>Direct selling plus digital/social campaign for customer acquisition.</p><p class=outcome>Outcome: brand visibility and customer engagement strengthened.</p></div>
 <div class=card><p class=date>No. 03 — Brand Launch · Sep–Nov 2026</p><h3>Brand Launch (Bagichi Tea)</h3><p>Four tea varieties sourced from Palampur, sold directly to customers.</p><p class=outcome>Outcome: ₹40,000 revenue generated.</p></div></div></section>
 
-<section><p class=kicker>Skills</p><h2>What I bring to a team</h2><p><span class=tag>Brand Launch</span><span class=tag>Brand Building</span><span class=tag>Brand Positioning</span><span class=tag>Product Launch</span><span class=tag>Customer Acquisition</span><span class=tag>Sales Strategy</span><span class=tag>CRM</span><span class=tag>Marketing Analytics</span><span class=tag>MS Excel</span><span class=tag>Inventory Management</span><span class=tag>Demand Forecasting</span><span class=tag>Process Improvement</span><span class=tag>Negotiation</span></p></section>
+<section id=skills><p class=kicker>Skills</p><h2>What I bring to a team</h2><p><span class=tag>Brand Launch</span><span class=tag>Brand Building</span><span class=tag>Brand Positioning</span><span class=tag>Product Launch</span><span class=tag>Customer Acquisition</span><span class=tag>Sales Strategy</span><span class=tag>CRM</span><span class=tag>Marketing Analytics</span><span class=tag>MS Excel</span><span class=tag>Inventory Management</span><span class=tag>Demand Forecasting</span><span class=tag>Process Improvement</span><span class=tag>Negotiation</span></p></section>
 
 <section><p class=kicker>Certifications & Highlights</p><h2>Learning beyond the classroom</h2><div class=grid>
 <div class=card><h3>Certifications</h3><p>SDC Excel and Stock Market Trading — LPU<br>Marketing Analytics Foundations — LinkedIn<br>Social Media Marketing Foundations — LinkedIn<br>Strategic Thinking for Growth Marketers — LinkedIn<br>AI and Digital Marketing Trends — LinkedIn</p></div>
 <div class=card><h3>Highlights</h3><p>IBM Foundation Day & quiz goodies winner · Debate Den 2.0 · Round Table Discourse 7.0 · Swadeshi Mela · BD Agro visit</p></div></div></section>
 
-<section><p class=kicker>Education</p><h2>Academic journey</h2><div class=grid>
+<section id=education><p class=kicker>Education</p><h2>Academic journey</h2><div class=grid>
 <div class=card><h3>Master of Business Administration</h3><p>Lovely Professional University, Phagwara<br>CGPA 6.55 · Aug 2026 – Pursuing</p></div>
 <div class=card><h3>B.Sc. Hospitality and Hotel Administration</h3><p>IHM Shimla · CGPA 6.5 · 2020–2023</p></div>
 <div class=card><h3>Higher Secondary (PCM)</h3><p>Bharti Vidya Peeth Sr. Sec. School, Baijnath · 60%</p></div></div></section>
-<footer>© Ashrut Sharma · ashruts03-web.github.io</footer></body></html>
+<div class=contact id=contact><p class=kicker>Contact</p><h2>Let's connect</h2><p>Open to internships, live projects and opportunities in marketing, sales and operations.</p><br><a class=btn href='mailto:ashruts02@gmail.com'>Email Me</a><a class='btn alt' href='https://linkedin.com/in/ashrut-sharma-2540b32bb'>LinkedIn ↗</a><a class='btn alt' href='Ashrut-Sharma-Resume.pdf'>Download Resume</a></div><footer>© Ashrut Sharma · ashruts03-web.github.io</footer></body></html>
